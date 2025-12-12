@@ -1,0 +1,7 @@
+*.mp4
+*.mp3
+*.mov
+downloads/
+remixed_videos/
+__pycache__/
+.DS_Store
